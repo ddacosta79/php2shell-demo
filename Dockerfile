@@ -1,5 +1,5 @@
 # Customer portal: PHP application served by Apache.
-FROM docker.io/library/php:8.3.35-apache
+FROM docker.io/library/php:8.3.37-apache
 
 LABEL org.opencontainers.image.title="customer-portal" \
       org.opencontainers.image.description="Customer portal web application (PHP / Apache)" \
